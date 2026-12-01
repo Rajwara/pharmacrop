@@ -122,7 +122,6 @@ export default async function Page() {
               <div class="cs_accred_bar">
                 <span class="cs_accred_bar_item"><img src="/assets/img/General Images/Certifications/AUSTRALIAN-MADE.png" alt="Australian Made"></span>
                 <span class="cs_accred_bar_item"><img src="/assets/img/General Images/Certifications/GMP-CERTIFIED.png" alt="GMP Certified"></span>
-                <span class="cs_accred_bar_item"><img src="/assets/img/General Images/Certifications/TGA-LICENSED.png" alt="TGA Licensed"></span>
               </div>
             </div>
           </div>
