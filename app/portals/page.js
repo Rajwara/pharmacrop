@@ -81,7 +81,6 @@ export default function Page() {
       }
     </style>
     <section class="cs_portal_section">
-      <span class="cs_portal_corner_tagline">Cultivating<br>A Healthier<br>Tomorrow</span>
       <div class="container">
         <div class="cs_portal_head">
           <span class="cs_portal_pill wow fadeInUp">PharmaCrop Portal</span>
