@@ -127,7 +127,7 @@ export default function Page() {
           <div class="cs_portfolio_card wow fadeInUp">
             <div class="cs_portfolio_icon"><i class="fa-solid fa-cannabis"></i></div>
             <h3>Dried Flower</h3>
-            <p>Australian-grown dried flower across the Noosa Selects and PharmaCrop Premium ranges.</p>
+            <p>Australian-grown dried flower across the Value Range and PharmaCrop Premium ranges.</p>
             <a href="#dried-flower">VIEW DRIED FLOWER &rarr;</a>
           </div>
           <div class="cs_portfolio_card wow fadeInUp" data-wow-delay="0.1s">
@@ -186,12 +186,12 @@ export default function Page() {
         <div class="cs_dflower_head wow fadeInUp">
           <span class="cs_dflower_label">DRIED FLOWER</span>
           <h2>AUSTRALIAN-GROWN DRIED FLOWER</h2>
-          <p>PharmaCrop&rsquo;s Australian-grown dried flower portfolio is available across two distinct ranges: Noosa Selects and PharmaCrop Premium.</p>
+          <p>PharmaCrop&rsquo;s Australian-grown dried flower portfolio is available across two distinct ranges: Value Range and PharmaCrop Premium.</p>
         </div>
         <div class="cs_dflower_images wow fadeInUp">
           <figure>
-            <img src="/assets/img/Products/Noosa Selects Range.webp" alt="Noosa Selects dried flower range">
-            <figcaption>Noosa Selects Range</figcaption>
+            <img src="/assets/img/Products/Noosa Selects Range.webp" alt="Value Range dried flower range">
+            <figcaption>Value Range</figcaption>
           </figure>
           <figure>
             <img src="/assets/img/Products/PharmaCrop Premium Range.webp" alt="PharmaCrop Premium dried flower range">
@@ -201,7 +201,7 @@ export default function Page() {
         <div class="cs_dflower_body">
           <div class="cs_dflower_copy wow fadeInLeft">
             <p>PharmaCrop&rsquo;s dried flower range is Australian-grown and supported by controlled cultivation, pharmaceutical quality systems and an integrated manufacturing platform.</p>
-            <p>Across the Noosa Selects and PharmaCrop Premium ranges, PharmaCrop offers a broad selection of finished dried flower products across multiple strengths and product profiles.</p>
+            <p>Across the Value Range and PharmaCrop Premium ranges, PharmaCrop offers a broad selection of finished dried flower products across multiple strengths and product profiles.</p>
             <div class="cs_dflower_ctas">
               <a href="/portals" class="cs_products_btn_primary" style="color:#023232;">LEARN MORE &rarr;</a>
               <a href="/contact" class="cs_btn cs_style_2 cs_bold cs_heading_color">PRODUCT ENQUIRY &rarr;</a>
@@ -210,11 +210,11 @@ export default function Page() {
           <div class="cs_dflower_lists wow fadeInRight">
             <div class="cs_range_card">
               <div class="cs_range_icon"><i class="fa-solid fa-tag"></i></div>
-              <span class="cs_range_eyebrow">Noosa Selects</span>
+              <span class="cs_range_eyebrow">Value Range</span>
               <h3 class="cs_range_title">Our Accessible Range</h3>
               <p class="cs_range_tagline">Redefining value, the Australian way.</p>
               <p class="cs_range_desc">Australian-grown dried flower combining local cultivation, consistent quality and accessible value across a broad range of strengths and profiles.</p>
-              <a href="/portals" class="cs_range_cta">DISCOVER NOOSA SELECTS &rarr;</a>
+              <a href="/portals" class="cs_range_cta">DISCOVER VALUE RANGE &rarr;</a>
             </div>
             <div class="cs_range_card">
               <div class="cs_range_icon"><i class="fa-solid fa-award"></i></div>
