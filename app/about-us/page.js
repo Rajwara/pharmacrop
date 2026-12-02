@@ -2,13 +2,13 @@ import { OG_DEFAULTS } from "../lib/seo";
 
 export const metadata = {
   title: "About Us - PharmaCrop",
-  description: "Learn about PharmaCrop's Australian-grown, GMP-certified medicinal cannabis cultivation in the Noosa Hinterland, backed by pharmaceutical-grade precision and TGA licensing.",
-  keywords: ["about PharmaCrop", "medicinal cannabis company Australia", "Noosa Hinterland cultivation", "GMP-certified facility", "TGA-licensed cannabis producer"],
+  description: "Learn about PharmaCrop's Australian-grown, GMP-certified medicinal cannabis cultivation in the Noosa Hinterland, backed by pharmaceutical-grade precision.",
+  keywords: ["about PharmaCrop", "medicinal cannabis company Australia", "Noosa Hinterland cultivation", "GMP-certified facility"],
   alternates: { canonical: "/about-us" },
   openGraph: {
     ...OG_DEFAULTS,
     title: "About Us - PharmaCrop",
-    description: "Learn about PharmaCrop's Australian-grown, GMP-certified medicinal cannabis cultivation in the Noosa Hinterland, backed by pharmaceutical-grade precision and TGA licensing.",
+    description: "Learn about PharmaCrop's Australian-grown, GMP-certified medicinal cannabis cultivation in the Noosa Hinterland, backed by pharmaceutical-grade precision.",
     url: "/about-us",
   },
 };
@@ -198,7 +198,7 @@ export default function Page() {
           <div class="cs_licensing_card wow fadeInUp" data-wow-delay="0.2s">
             <div class="cs_licensing_icon"><i class="fa-solid fa-industry"></i></div>
             <h3>Manufacturing</h3>
-            <p>TGA Licence to manufacture therapeutic goods within PharmaCrop&rsquo;s Australian manufacturing platform.</p>
+            <p>Manufacturing Licence to produce therapeutic goods within PharmaCrop&rsquo;s Australian manufacturing platform.</p>
           </div>
           <div class="cs_licensing_card wow fadeInUp">
             <div class="cs_licensing_icon"><i class="fa-solid fa-box"></i></div>
@@ -575,10 +575,6 @@ export default function Page() {
             <div class="cs_footer_v2_badge">
               <img src="/assets/img/General Images/Certifications/GMP-CERTIFIED.png" alt="GMP Certified" class="cs_footer_v2_badge_img">
               <span class="cs_footer_v2_badge_label">GMP Certified</span>
-            </div>
-            <div class="cs_footer_v2_badge">
-              <img src="/assets/img/General Images/Certifications/TGA-LICENSED.png" alt="TGA Licensed" class="cs_footer_v2_badge_img">
-              <span class="cs_footer_v2_badge_label">TGA Licensed</span>
             </div>
           </div>
         </div>

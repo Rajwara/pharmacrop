@@ -164,10 +164,9 @@ export default function Page() {
           <div class="cs_auth_accred_bar">
             <span class="cs_auth_accred_item"><img src="/assets/img/General Images/Certifications/AUSTRALIAN-MADE.png" alt="Australian Made"></span>
             <span class="cs_auth_accred_item"><img src="/assets/img/General Images/Certifications/GMP-CERTIFIED.png" alt="GMP Certified"></span>
-            <span class="cs_auth_accred_item"><img src="/assets/img/General Images/Certifications/TGA-LICENSED.png" alt="TGA Licensed"></span>
           </div>
           <div class="cs_auth_left_bottom_row">
-            <p>Australian-Grown &middot; GMP Certified &middot; TGA Licensed</p>
+            <p>Australian-Grown &middot; GMP Certified</p>
           </div>
         </div>
       </div>

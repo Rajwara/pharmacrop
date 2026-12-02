@@ -2,13 +2,13 @@ import { OG_DEFAULTS } from "../lib/seo";
 
 export const metadata = {
   title: "Products - PharmaCrop",
-  description: "Browse PharmaCrop's range of Australian-grown, GMP-certified medicinal cannabis products, backed by pharmaceutical-grade quality and TGA licensing.",
-  keywords: ["medicinal cannabis products Australia", "Australian-grown cannabis products", "GMP-certified cannabis products", "TGA-licensed cannabis"],
+  description: "Browse PharmaCrop's range of Australian-grown, GMP-certified medicinal cannabis products, backed by pharmaceutical-grade quality.",
+  keywords: ["medicinal cannabis products Australia", "Australian-grown cannabis products", "GMP-certified cannabis products"],
   alternates: { canonical: "/products" },
   openGraph: {
     ...OG_DEFAULTS,
     title: "Products - PharmaCrop",
-    description: "Browse PharmaCrop's range of Australian-grown, GMP-certified medicinal cannabis products, backed by pharmaceutical-grade quality and TGA licensing.",
+    description: "Browse PharmaCrop's range of Australian-grown, GMP-certified medicinal cannabis products, backed by pharmaceutical-grade quality.",
     url: "/products",
   },
 };
@@ -535,10 +535,6 @@ export default function Page() {
             <div class="cs_footer_v2_badge">
               <img src="/assets/img/General Images/Certifications/GMP-CERTIFIED.png" alt="GMP Certified" class="cs_footer_v2_badge_img">
               <span class="cs_footer_v2_badge_label">GMP Certified</span>
-            </div>
-            <div class="cs_footer_v2_badge">
-              <img src="/assets/img/General Images/Certifications/TGA-LICENSED.png" alt="TGA Licensed" class="cs_footer_v2_badge_img">
-              <span class="cs_footer_v2_badge_label">TGA Licensed</span>
             </div>
           </div>
         </div>

@@ -196,10 +196,6 @@ export const footerHtml = `
               <img src="/assets/img/General Images/Certifications/GMP-CERTIFIED.png" alt="GMP Certified" class="cs_footer_v2_badge_img">
               <span class="cs_footer_v2_badge_label">GMP Certified</span>
             </div>
-            <div class="cs_footer_v2_badge">
-              <img src="/assets/img/General Images/Certifications/TGA-LICENSED.png" alt="TGA Licensed" class="cs_footer_v2_badge_img">
-              <span class="cs_footer_v2_badge_label">TGA Licensed</span>
-            </div>
           </div>
         </div>
       </div>

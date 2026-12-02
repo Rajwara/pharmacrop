@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata = {
   metadataBase: new URL("https://pharmacrop.com.au"),
   title: "PharmaCrop - Australian-Grown. Complete Control.",
-  description: "Natural cultivation with pharmaceutical precision. Australian-grown, GMP-certified, TGA-licensed medicinal cannabis products.",
+  description: "Natural cultivation with pharmaceutical precision. Australian-grown, GMP-certified medicinal cannabis products.",
   icons: {
     icon: "/assets/img/General Images/Branding/favicon.png",
   },

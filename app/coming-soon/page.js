@@ -81,10 +81,6 @@ export default function Page() {
             <img src="/assets/img/General Images/Certifications/GMP-CERTIFIED.png" alt="GMP Certified">
             <span>GMP Certified</span>
           </div>
-          <div class="cs_coming_soon_badge">
-            <img src="/assets/img/General Images/Certifications/TGA-LICENSED.png" alt="TGA Licensed">
-            <span>TGA Licensed</span>
-          </div>
         </div>
         <p class="cs_coming_soon_copyright">&copy; 2026 PharmaCrop. All rights reserved. Developed by <a href="https://penaxis.com/" target="_blank" rel="noopener">Penaxis</a>.</p>
       </div>

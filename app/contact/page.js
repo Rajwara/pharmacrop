@@ -222,7 +222,6 @@ export default function Page() {
           <div class="cs_trust_strip_bar">
             <span class="cs_trust_strip_item"><img src="/assets/img/General Images/Certifications/AUSTRALIAN-MADE.png" alt="Australian Made"><span>Australian Made</span></span>
             <span class="cs_trust_strip_item"><img src="/assets/img/General Images/Certifications/GMP-CERTIFIED.png" alt="GMP Certified"><span>GMP Certified</span></span>
-            <span class="cs_trust_strip_item"><img src="/assets/img/General Images/Certifications/TGA-LICENSED.png" alt="TGA Licensed"><span>TGA Licensed</span></span>
           </div>
         </div>
       </div>
@@ -319,10 +318,6 @@ export default function Page() {
             <div class="cs_footer_v2_badge">
               <img src="/assets/img/General Images/Certifications/GMP-CERTIFIED.png" alt="GMP Certified" class="cs_footer_v2_badge_img">
               <span class="cs_footer_v2_badge_label">GMP Certified</span>
-            </div>
-            <div class="cs_footer_v2_badge">
-              <img src="/assets/img/General Images/Certifications/TGA-LICENSED.png" alt="TGA Licensed" class="cs_footer_v2_badge_img">
-              <span class="cs_footer_v2_badge_label">TGA Licensed</span>
             </div>
           </div>
         </div>
