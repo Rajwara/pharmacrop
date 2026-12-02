@@ -157,7 +157,7 @@ export default function Page() {
                   </span>
                 </div>
                 <div class="cs_accordian_body cs_heading_color cs_opacity_7_5">
-                  <p>Official guidance for patients and health professionals is published directly by Australia's Therapeutic Goods Administration (TGA). See the TGA Guidance section on our homepage for links to the relevant resources.</p>
+                  <p>Official guidance for patients and health professionals is published directly by Australia's Therapeutic Goods Administration (TGA) at <a href="https://www.tga.gov.au" target="_blank" rel="noopener">tga.gov.au</a>.</p>
                 </div>
               </div><!-- .cs_accordian -->
             </div>
