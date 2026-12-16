@@ -211,12 +211,12 @@ export default function RootLayout({ children }) {
           </div>
         </div>
 
-        <Script src="/assets/js/jquery-3.7.1.min.js" strategy="beforeInteractive" />
-        <Script src="/assets/js/jquery.slick.min.js" strategy="beforeInteractive" />
-        <Script src="/assets/js/wow.min.js" strategy="beforeInteractive" />
-        <Script src="/assets/js/isotope.pkg.min.js" strategy="beforeInteractive" />
-        <Script src="/assets/js/lightgallery.min.js" strategy="beforeInteractive" />
-        <Script src="/assets/js/main.js" strategy="beforeInteractive" />
+        <Script src="/assets/js/jquery-3.7.1.min.js" strategy="afterInteractive" />
+        <Script src="/assets/js/jquery.slick.min.js" strategy="afterInteractive" />
+        <Script src="/assets/js/wow.min.js" strategy="afterInteractive" />
+        <Script src="/assets/js/isotope.pkg.min.js" strategy="afterInteractive" />
+        <Script src="/assets/js/lightgallery.min.js" strategy="afterInteractive" />
+        <Script src="/assets/js/main.js" strategy="afterInteractive" />
         <Script src="https://www.google.com/recaptcha/api.js" strategy="afterInteractive" />
         <Script id="cs_scroll_top_script" strategy="afterInteractive">
           {`

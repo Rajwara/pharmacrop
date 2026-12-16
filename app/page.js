@@ -51,6 +51,12 @@ export default async function Page() {
 
   return (
     <>
+    <link
+      rel="preload"
+      as="image"
+      href="/assets/img/Home/Banner/1.webp"
+      fetchPriority="high"
+    />
     <div
       dangerouslySetInnerHTML={{
         __html: `
