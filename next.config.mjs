@@ -22,6 +22,26 @@ const nextConfig = {
         destination: "/login",
         permanent: true,
       },
+      {
+        source: "/about-pharmacrop-australian-grown-products-gmp-manufacturing",
+        destination: "/about-us",
+        permanent: true,
+      },
+      {
+        source: "/industry",
+        destination: "/about-us",
+        permanent: true,
+      },
+      {
+        source: "/margaret-meldrum",
+        destination: "/our-team",
+        permanent: true,
+      },
+      {
+        source: "/mastermega-content/mastermega-content-megamenu-menuitem",
+        destination: "/",
+        permanent: true,
+      },
     ];
   },
 };
